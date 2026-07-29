@@ -1,0 +1,134 @@
+.dashboard-card{
+    color:#fff;
+    border-radius:18px;
+    padding:25px;
+    min-height:170px;
+    transition:.3s;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+    position:relative;
+    overflow:hidden;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+}
+
+.dashboard-card h6{
+    font-size:15px;
+    opacity:.9;
+}
+
+.dashboard-card h2{
+    font-size:38px;
+    font-weight:700;
+    margin-top:20px;
+}
+
+.dashboard-icon{
+    position:absolute;
+    right:20px;
+    top:20px;
+    font-size:42px;
+    opacity:.25;
+}
+
+.customers{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.leads{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.orders{
+    background:linear-gradient(135deg,#43e97b,#38f9d7);
+}
+
+.invoices{
+    background:linear-gradient(135deg,#ff9966,#ff5e62);
+}
+
+.newlead{
+    background:linear-gradient(135deg,#36d1dc,#5b86e5);
+}
+
+.qualified{
+    background:linear-gradient(135deg,#f7971e,#ffd200);
+}
+
+.converted{
+    background:linear-gradient(135deg,#11998e,#38ef7d);
+}
+
+.users{
+    background:linear-gradient(135deg,#fc466b,#3f5efb);
+}
+.dashboard-card {
+    color: white;
+    border-radius: 18px;
+    padding: 25px;
+    min-height: 170px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-8px);
+}
+
+.dashboard-card h6 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.dashboard-card h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.dashboard-icon {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 42px;
+    opacity: 0.25;
+}
+
+.customers {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.leads {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.orders {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.invoices {
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
+.newlead {
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+}
+
+.qualified {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.converted {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.users {
+    background: linear-gradient(135deg, #fc466b, #3f5efb);
+}
+
+canvas {
+    max-height: 320px;
+}

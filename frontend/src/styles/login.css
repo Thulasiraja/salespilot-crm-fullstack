@@ -1,0 +1,72 @@
+body{
+    margin:0;
+     font-family: "Poppins", sans-serif;
+}
+
+.login-page{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#2563eb,#4f46e5);
+    position:relative;
+    overflow:hidden;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.15);
+}
+
+.left-content{
+    color:#fff;
+    position:relative;
+    z-index:2;
+}
+
+.left-content h1{
+    font-size:60px;
+    font-weight:700;
+}
+
+.left-content p{
+    margin-top:20px;
+    font-size:20px;
+    width:85%;
+}
+
+.feature-box{
+    margin-top:40px;
+}
+
+.feature-box h5{
+    margin-bottom:18px;
+    font-weight:500;
+}
+
+.login-card{
+    width:420px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+    color:#fff;
+    position:relative;
+    z-index:2;
+}
+
+.login-card input{
+    height:50px;
+    border-radius:10px;
+    border:none;
+}
+
+.login-btn{
+    height:50px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    transform:translateY(-3px);
+}
